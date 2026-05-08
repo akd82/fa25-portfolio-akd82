@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Robot Project
-description: individual Contribution to the Project
+description: Individual Contribution to the Project
 technologies: Arduino IDE
 image: /assets/images/robot-project.jpg
 ---
