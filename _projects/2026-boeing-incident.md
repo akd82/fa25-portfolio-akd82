@@ -6,7 +6,7 @@ technologies: N/A
 image: /assets/images/boeing-plane.jpg
 ---
 
-How MCAS Affected Aircraft Safety
+**How MCAS Affected Aircraft Safety**
 
 The Boeing 737 MAX was developed with changes intended to improve the performance and efficiency of the aircraft. One important change was the 
 installation of larger engines, which affected the aircraft's handling characteristics. Boeing introduced the Maneuvering Characteristics Augmentation
@@ -15,7 +15,7 @@ moving the aircraft's stabilizer downward. Pilots were also not given sufficient
 problems occurred, the combination of unexpected system behavior and limited pilot awareness made it difficult to respond. These problems were 
 important factors in the Lion Air Flight 610 and Ethiopian Airlines Flight 302 accidents, which claimed 346 lives [1].
 
-The People Affected by Engineering Decisions
+**The People Affected by Engineering Decisions**
 
 The consequences of the 737 MAX failures extended well beyond Boeing. Passengers and their families suffered the greatest losses, while pilots were
 placed in situations involving a system they had limited knowledge of. Boeing's engineers and management had much greater access to information about
@@ -24,7 +24,7 @@ This difference in access to information and decision-making power is important 
 engineered product should not have to understand its hidden risks or identify its design problems themselves. That responsibility belongs primarily to
 the people and organizations developing, testing, and approving it.
 
-Business Decisions and the Certification Process
+**Business Decisions and the Certification Process**
 
 The pressure to compete with other aircraft manufacturers influenced decisions during the 737 MAX program. Avoiding additional pilot training and 
 keeping the certification process moving were important business considerations. These priorities may have affected how MCAS was presented and 
@@ -34,7 +34,7 @@ Boeing and the agency [2]. This suggests that the problems were not limited to t
 company and certification process also mattered. When business goals and safety requirements compete, organizations need procedures that prevent 
 commercial priorities from influencing technical safety judgments.
 
-What Engineers Owe the Public
+**What Engineers Owe the Public**
 
 The ASME Code of Ethics states that engineers must “hold paramount the safety, health, and welfare of the public” [3]. This principle is especially 
 important when engineers work on products where a failure can cost lives. An engineer may be expected to follow company procedures and meet project 
@@ -43,7 +43,7 @@ sensor inputs, repeated MCAS activation, and pilot awareness should have receive
 also have a responsibility to communicate technical information accurately, even when doing so may create delays or disagreements with management. 
 Following instructions or completing certification paperwork is not enough if serious safety questions remain unanswered.
 
-Changes Needed to Avoid Similar Failures
+**Changes Needed to Avoid Similar Failures**
 
 Avoiding another incident like the 737 MAX requires improvements in both company practices and regulatory oversight. Engineers should be encouraged to
 report potential hazards early, keep records of their concerns, and seek additional review when they believe a problem has not been addressed. Boeing
@@ -53,7 +53,7 @@ systems. These measures would make it less likely that important concerns are mi
 is that aircraft safety depends not only on whether a design works as intended, but also on whether engineers, companies, and regulators are willing 
 to question it when something may be wrong.
 
-References
+**References**
 
 [1] U.S. House Committee on Transportation and Infrastructure, Final Committee Report: Design, Development & Certification of the Boeing 737 MAX, 2020.
 
